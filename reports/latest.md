@@ -1,6 +1,6 @@
 # Daily Growth Report
 
-Generated: 2026-12-08 01:13 UTC
+Generated: 2026-12-08 23:03 UTC
 
 > Public-site evidence only. Revenue, signup, activation, and checkout conclusions require connected analytics.
 
